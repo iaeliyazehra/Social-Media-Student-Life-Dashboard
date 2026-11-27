@@ -56,7 +56,7 @@ This project explores how social media habits relate to students' sleep quality,
 
 ## Live Dashboard
 
-Coming soon.
+View Live Dashboard — Beyond the Scroll : (https://beyond-the-scroll.streamlit.app)
 
 ## Conclusion
 
