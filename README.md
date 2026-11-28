@@ -1,6 +1,6 @@
 
 # Beyond the Scroll
-### Social Media Impact on Student Life
+### Social Media & Student Life
 
 ## Project Overview
 
